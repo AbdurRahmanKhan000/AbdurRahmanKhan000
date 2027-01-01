@@ -101,8 +101,10 @@
 ```js
 const ark = {
   location: "Peshawar → Remote Worldwide",
-  role: "DevOps • Cloud • Ethical Hacker • AI Systems",
+  role: "Software Engineering • ARK Ecosystem • AI Systems",
   current: "Building ARK Ecosystem (arkShell, arkDrop, arkBrowse, RepoRadar)",
-  stack: "Java • Python • Spring Boot • RAG • Ollama • Docker • AWS/GCP",
+  stack: "Rust • React • TypeScript • Python • Tauri • RAG • Ollama",
   contact: "arkmfk27@gmail.com → open to internships & freelance"
 }
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:0f172a&height=120&section=footer" />
