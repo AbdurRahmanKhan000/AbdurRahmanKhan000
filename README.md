@@ -70,9 +70,9 @@
 
 |  |  |
 |---|---|
-| **[arkShell](https://github.com/AbdurRahmanKhan000/arkShell)** — Windows shell in plain words<br/>910 commands, its own window and tabs, warnings before danger<br/>`Rust` `Windows` | **[arkDrop](https://github.com/AbdurRahmanKhan000/arkDrop)** — Send files to Google Drive in one click<br/>Explorer right-click, auto-update, live speed and time remaining<br/>`Tauri` `React` |
+| **[arkShell](https://github.com/AbdurRahmanKhan000/arkShell)** — Windows shell in plain words<br/>910 commands, its own window and tabs, warnings before danger<br/>`Rust` `Windows` | **[arkDrop](https://github.com/AbdurRahmanKhan000/arkDrop)** — Send files to Google Drive in one click<br/>Explorer right-click, auto-update, live speed and time remaining<br/>`Tauri` `React` · [Website](https://abdurrahmankhan000.github.io/arkDrop/) |
 | **[arkBrowse](https://github.com/AbdurRahmanKhan000/arkBrowse)** — Privacy-first desktop browser<br/>Memory-only profiles and tracker blocking<br/>`Python` `PyQt6` | **[RepoRadar](https://github.com/AbdurRahmanKhan000/RepoRadar)** — Score a public Git repo before you trust it<br/>Local-first Chromium extension with evidence for every score<br/>`TypeScript` `Browser Extension` |
-| **[CaseBridge](https://github.com/AbdurRahmanKhan000/CaseBridge)** — Anonymous university complaint system<br/>Private tracking code, secure messaging, staff dashboard<br/>`React` `TypeScript` `Supabase` | **[arkAI](https://github.com/AbdurRahmanKhan000/CodeAlpha_Cloud_AIChatbot)** — Free orchestrated chatbot<br/>Routes across models, no single-model dependence<br/>`Multi-model` `Free tier` |
+| **[CaseBridge](https://github.com/AbdurRahmanKhan000/CaseBridge)** — Anonymous university complaint system<br/>Private tracking code, secure messaging, staff dashboard<br/>`React` `TypeScript` `Supabase` · [Live site](https://arkecosystem.vercel.app/) | **[arkAI](https://github.com/AbdurRahmanKhan000/CodeAlpha_Cloud_AIChatbot)** — Free orchestrated chatbot<br/>Routes across models, no single-model dependence<br/>`Multi-model` `Free tier` |
 
 
 ---
