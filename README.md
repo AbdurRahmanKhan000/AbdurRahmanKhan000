@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Location-Peshawar%2C%20Pakistan-0f172a?style=flat-square&logo=googlemaps&logoColor=06b6d4" />
   <img src="https://img.shields.io/badge/Focus-Zero--Trust+%7C+RAG+%7C+Offline--First+AI-7c3aed?style=flat-square" />
   <img src="https://img.shields.io/badge/Experience-2.5%2B+Years-06b6d4?style=flat-square" />
-  <img src="https://img.shields.io/badge/Projects-9%2B+Shipped-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Projects-30%2B+Public+Repos-success?style=flat-square" />
 </p>
 
 ---
