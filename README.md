@@ -24,7 +24,7 @@
 
 <img align="right" width="360" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d285065eb9b.gif" />
 
-> Computer Science undergraduate with over 2.5 years of hands-on experience in **DevOps, Cloud Engineering, Ethical Hacking, and AI Systems Development**. Focused on designing and delivering secure, scalable, and offline-first architectures — from database modeling and system design to CI/CD automation and security hardening.
+> Software Engineering undergraduate at UET Peshawar with over 2.5 years of hands-on experience in **DevOps, Cloud Engineering, Ethical Hacking, and AI Systems Development**. Focused on designing and delivering secure, scalable, and offline-first architectures — from database modeling and system design to CI/CD automation and security hardening.
 
 - 🔭 **Currently Building →** ARK Ecosystem including `arkEngine`, `arkBrowse`, `GitGuard`, `PasteWrap`, and `DevCost Lens`
 - 🧠 **Core Expertise →** Local LLM inference (Ollama / Llama 3.2), Retrieval-Augmented Generation (RAG), LangChain4j, FAISS Vector Search, JavaFX and Spring Boot
