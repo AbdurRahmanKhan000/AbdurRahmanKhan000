@@ -51,6 +51,8 @@
   <img src="https://img.shields.io/badge/FAISS-06b6d4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Llama_3.2-0f172a?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PySide6-3776AB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
 </p>
 
 ---
