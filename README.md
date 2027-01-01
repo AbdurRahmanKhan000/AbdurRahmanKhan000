@@ -1,7 +1,7 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:06b6d4&height=220&section=header&text=Abdur%20Rahman%20Khan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20ARK%20Ecosystem%20%7C%20Windows%20Tools%20%7C%20AI%20Builder&descAlignY=60&descSize=17" />
+<img width="100%" alt="Abdur Rahman Khan" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:06b6d4&height=220&section=header&text=Abdur%20Rahman%20Khan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20ARK%20Ecosystem%20%7C%20Windows%20Tools%20%7C%20AI%20Builder&descAlignY=60&descSize=17" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&center=true&vCenter=true&width=900&lines=Software+Engineering+%7C+UET+Peshawar;Building+arkShell+%E2%80%A2+arkDrop+%E2%80%A2+arkBrowse+%E2%80%A2+RepoRadar;Fast%2C+Private+%26+Local-First+Tools;Rust+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Python" />
+  <img alt="Software Engineering, ARK Ecosystem, local-first tools" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&center=true&vCenter=true&width=900&lines=Software+Engineering+%7C+UET+Peshawar;Building+arkShell+%E2%80%A2+arkDrop+%E2%80%A2+arkBrowse+%E2%80%A2+RepoRadar;Fast%2C+Private+%26+Local-First+Tools;Rust+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Python" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ### ⚡ About Me
 
-<img align="right" width="360" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d285065eb9b.gif" />
+<img align="right" width="360" alt="Coding animation" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d285065eb9b.gif" />
 
 > Software Engineering undergraduate at UET Peshawar with over 2.5 years of hands-on experience in **DevOps, Cloud Engineering, Ethical Hacking, and AI Systems Development**. Focused on designing and delivering secure, scalable, and offline-first architectures — from database modeling and system design to CI/CD automation and security hardening.
 
@@ -80,8 +80,8 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdurRahmanKhan000&theme=tokyonight" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=AbdurRahmanKhan000&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed" />
+  <img width="49%" alt="GitHub profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdurRahmanKhan000&theme=tokyonight" />
+  <img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=AbdurRahmanKhan000&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed" />
 </p>
 <p align="center">
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdurRahmanKhan000&theme=tokyonight" />
