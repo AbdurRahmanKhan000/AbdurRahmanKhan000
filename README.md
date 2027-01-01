@@ -27,8 +27,8 @@
 > Software Engineering undergraduate at UET Peshawar with over 2.5 years of hands-on experience in **DevOps, Cloud Engineering, Ethical Hacking, and AI Systems Development**. Focused on designing and delivering secure, scalable, and offline-first architectures — from database modeling and system design to CI/CD automation and security hardening.
 
 - 🔭 **Currently Building →** ARK Ecosystem including `arkShell`, `arkDrop`, `arkBrowse`, `RepoRadar`, `arkEngine`, and `DevCost Lens`
-- 🧠 **Core Expertise →** Local LLM inference (Ollama / Llama 3.2), Retrieval-Augmented Generation (RAG), LangChain4j, FAISS Vector Search, JavaFX and Spring Boot
-- 🛡️ **Engineering Approach →** Clean architecture, zero-trust security principles, performance optimization, and production-grade documentation
+- 🧠 **Core Expertise →** Rust and Tauri desktop apps, React and TypeScript, local LLM inference (Ollama / Llama 3.2), Retrieval-Augmented Generation (RAG), LangChain4j, FAISS Vector Search, JavaFX and Spring Boot
+- 🛡️ **Engineering Approach →** Clean architecture, privacy-first and local-first design, performance optimization, production-grade documentation, and verifying every release live before calling it done
 
 <br clear="right"/>
 
