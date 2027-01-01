@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:06b6d4&height=220&section=header&text=Abdur%20Rahman%20Khan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20ARK%20Ecosystem%20%7C%20Windows%20Tools%20%7C%20AI%20Builder&descAlignY=60&descSize=17" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&center=true&vCenter=true&width=900&lines=DevOps+Engineer+%7C+Cloud+%7C+Ethical+Hacker+%7C+AI+Builder;Designing+Secure%2C+Scalable+%26+Offline-First+Systems;Java+%E2%80%A2+Python+%E2%80%A2+Spring+%E2%80%A2+RAG+%E2%80%A2+Ollama+%E2%80%A2+Cloud;Open+to+Global+Opportunities" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&center=true&vCenter=true&width=900&lines=Software+Engineering+%7C+UET+Peshawar;Building+arkShell+%E2%80%A2+arkDrop+%E2%80%A2+arkBrowse+%E2%80%A2+RepoRadar;Fast%2C+Private+%26+Local-First+Tools;Rust+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Python" />
 </p>
 
 <p align="center">
