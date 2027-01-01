@@ -26,7 +26,7 @@
 
 > Software Engineering undergraduate at UET Peshawar with over 2.5 years of hands-on experience in **DevOps, Cloud Engineering, Ethical Hacking, and AI Systems Development**. Focused on designing and delivering secure, scalable, and offline-first architectures — from database modeling and system design to CI/CD automation and security hardening.
 
-- 🔭 **Currently Building →** ARK Ecosystem including `arkEngine`, `arkBrowse`, `GitGuard`, `PasteWrap`, and `DevCost Lens`
+- 🔭 **Currently Building →** ARK Ecosystem including `arkShell`, `arkDrop`, `arkBrowse`, `RepoRadar`, `arkEngine`, and `DevCost Lens`
 - 🧠 **Core Expertise →** Local LLM inference (Ollama / Llama 3.2), Retrieval-Augmented Generation (RAG), LangChain4j, FAISS Vector Search, JavaFX and Spring Boot
 - 🛡️ **Engineering Approach →** Clean architecture, zero-trust security principles, performance optimization, and production-grade documentation
 
@@ -103,7 +103,7 @@
 const ark = {
   location: "Peshawar → Remote Worldwide",
   role: "DevOps • Cloud • Ethical Hacker • AI Systems",
-  current: "Building ARK Ecosystem (arkEngine, GitGuard, DevCost Lens)",
+  current: "Building ARK Ecosystem (arkShell, arkDrop, arkBrowse, RepoRadar)",
   stack: "Java • Python • Spring Boot • RAG • Ollama • Docker • AWS/GCP",
   contact: "arkmfk27@gmail.com → open to internships & freelance"
 }
