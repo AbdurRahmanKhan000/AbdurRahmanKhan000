@@ -71,9 +71,9 @@
 
 |  |  |
 |---|---|
-| **🌪️ WarWind** — AI Cyber Defense Platform<br/>Synthetic Intel Engine, maps, voice alerts<br/>`Java` `Spring` `MongoDB` ➜ `Python` | **🧠 DocuBrain** — Offline RAG Docs<br/>100% offline, Llama 3.2 via Ollama, JavaFX<br/>`LangChain4j` `HikariCP` ➜ zero telemetry |
-| **🔬 ResearchPilot AI** — Research Workspace<br/>PDF RAG, citations, gap finder<br/>`PySide6` `Kimi K3` `FAISS` | **🏥 MediQuery** — AI Medicine Search<br/>NL → SQL via Gemini 1.5, 3NF, <100ms<br/>`Flask` `MySQL` `FULLTEXT` |
-| **🔐 Secure Offline Vault** — Zero-Trust<br/>PBKDF2 + AES-GCM 256, encrypted vault<br/>`Web Crypto API` `JS` | **🔥 Forest Fire Warning** — Embedded<br/>Arduino Uno + IR + Buzzer<br/>`Embedded C` `IoT` |
+| **[arkShell](https://github.com/AbdurRahmanKhan000/arkShell)** — Windows shell in plain words<br/>910 commands, its own window and tabs, warnings before danger<br/>`Rust` `Windows` | **[arkDrop](https://github.com/AbdurRahmanKhan000/arkDrop)** — Send files to Google Drive in one click<br/>Explorer right-click, auto-update, live speed and time remaining<br/>`Tauri` `React` |
+| **[arkBrowse](https://github.com/AbdurRahmanKhan000/arkBrowse)** — Privacy-first desktop browser<br/>Memory-only profiles and tracker blocking<br/>`Python` `PyQt6` | **[RepoRadar](https://github.com/AbdurRahmanKhan000/RepoRadar)** — Score a public Git repo before you trust it<br/>Local-first Chromium extension with evidence for every score<br/>`TypeScript` `Browser Extension` |
+| **[CaseBridge](https://github.com/AbdurRahmanKhan000/CaseBridge)** — Anonymous university complaint system<br/>Private tracking code, secure messaging, staff dashboard<br/>`React` `TypeScript` `Supabase` | **[arkAI](https://github.com/AbdurRahmanKhan000/CodeAlpha_Cloud_AIChatbot)** — Free orchestrated chatbot<br/>Routes across models, no single-model dependence<br/>`Multi-model` `Free tier` |
 
 
 ---
