@@ -59,13 +59,10 @@
 
 ### 💼 Experience
 
-**☁️ Cloud Computing Intern @ CodeAlpha — Virtual**
-`01 Oct 2026 ➜ 30 Oct 2026` • Online • Performance-based
-➜ Cloud assignments, projects & practical labs
-
-**🌐 Web Dev & SEO Intern @ INOVENTRA TECHNOLOGIES — Peshawar**
-`26 Jul 2026 ➜ 26 Oct 2026` • 3 Months • University Town + Youth Affairs KP
-➜ WordPress / HTML / CSS / Responsive ➜ On-Page, Technical, Local SEO & Audits ➜ Live client websites
+| Role | When | What I did |
+|---|---|---|
+| ☁️ **Cloud Computing Intern @ CodeAlpha** — Virtual | 01 Oct 2026 ➜ 30 Oct 2026 | Cloud assignments, projects & practical labs (online, performance-based) |
+| 🌐 **Web Dev & SEO Intern @ INOVENTRA TECHNOLOGIES** — Peshawar | 26 Jul 2026 ➜ 26 Oct 2026 | WordPress / HTML / CSS / Responsive, on-page, technical and local SEO, audits, live client websites (University Town + Youth Affairs KP) |
 
 ---
 
