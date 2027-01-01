@@ -42,7 +42,7 @@
 </p>
 <p align="center">
   <b>Backend • AI • Cloud • Tools</b><br>
-  <img src="https://skillicons.dev/icons?i=react,spring,flask,mysql,mongodb,sqlite,aws,gcp,azure,docker,kubernetes,git,github,linux,vercel,idea,vscode,gradle,maven" />
+  <img src="https://skillicons.dev/icons?i=react,tauri,spring,flask,mysql,postgres,supabase,mongodb,sqlite,aws,gcp,azure,docker,kubernetes,git,github,linux,vercel,idea,vscode,gradle,maven" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/RAG-0f172a?style=for-the-badge" />
