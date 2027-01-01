@@ -89,6 +89,10 @@
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdurRahmanKhan000&theme=tokyonight" />
 </p>
 
+<p align="center">
+  <img alt="Merged pull requests" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AAbdurRahmanKhan000%2520type%253Apr%2520is%253Amerged&query=%24.total_count&label=Merged%20PRs&color=7c3aed&style=for-the-badge" />
+</p>
+
 ---
 
 ### 📫 Let's Build Secure
@@ -106,5 +110,6 @@ const ark = {
   stack: "Rust • React • TypeScript • Python • Tauri • RAG • Ollama",
   contact: "arkmfk27@gmail.com → open to internships & freelance"
 }
+```
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:0f172a&height=120&section=footer" />
